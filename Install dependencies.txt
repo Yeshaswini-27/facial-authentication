@@ -1,0 +1,3 @@
+npx create-react-app facial-auth
+cd facial-auth
+npm install bootstrap
